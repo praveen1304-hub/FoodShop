@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu | Modern Bistro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Work+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .dot-leader {
+            flex-grow: 1;
+            border-bottom: 2px dotted #87736b;
+            margin: 0 8px;
+            position: relative;
+            top: -5px;
+        }
+        .bistro-card-hover {
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+        }
+        .bistro-card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0px 10px 30px rgba(27, 48, 34, 0.08);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary": "#ffffff",
+                      "primary-container": "#a0522d",
+                      "on-secondary-fixed-variant": "#364c3c",
+                      "surface-variant": "#ebe1da",
+                      "on-tertiary-container": "#e9e8e4",
+                      "primary-fixed-dim": "#ffb596",
+                      "tertiary": "#50504d",
+                      "inverse-primary": "#ffb596",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed": "#1b1c1a",
+                      "inverse-on-surface": "#f9efe8",
+                      "secondary-fixed": "#d0e9d4",
+                      "on-secondary": "#ffffff",
+                      "surface-container-high": "#f1e6df",
+                      "background": "#fff8f4",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed": "#360f00",
+                      "secondary": "#4d6453",
+                      "surface-container-highest": "#ebe1da",
+                      "on-background": "#1f1b17",
+                      "secondary-fixed-dim": "#b4cdb8",
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#fcf2ea",
+                      "surface-container": "#f6ece5",
+                      "surface-tint": "#944925",
+                      "outline": "#87736b",
+                      "secondary-container": "#cde6d1",
+                      "on-primary-container": "#ffe1d6",
+                      "tertiary-container": "#686865",
+                      "primary-fixed": "#ffdbcd",
+                      "surface": "#fff8f4",
+                      "on-secondary-container": "#516857",
+                      "on-surface-variant": "#54433c",
+                      "on-primary-fixed-variant": "#76320f",
+                      "tertiary-fixed": "#e4e2de",
+                      "error": "#ba1a1a",
+                      "inverse-surface": "#352f2b",
+                      "error-container": "#ffdad6",
+                      "surface-dim": "#e2d8d1",
+                      "on-tertiary-fixed-variant": "#474744",
+                      "primary": "#823b18",
+                      "on-tertiary": "#ffffff",
+                      "surface-bright": "#fff8f4",
+                      "tertiary-fixed-dim": "#c8c6c3",
+                      "outline-variant": "#dac1b8",
+                      "on-secondary-fixed": "#0b2013",
+                      "on-surface": "#1f1b17"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "sm": "12px",
+                      "margin-desktop": "64px",
+                      "xl": "80px",
+                      "gutter": "20px",
+                      "base": "8px",
+                      "margin-mobile": "16px",
+                      "md": "24px",
+                      "xs": "4px",
+                      "lg": "48px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Work Sans"],
+                      "title-lg": ["Work Sans"],
+                      "body-md": ["Work Sans"],
+                      "display-lg-mobile": ["Libre Caslon Text"],
+                      "headline-sm": ["Libre Caslon Text"],
+                      "headline-md": ["Libre Caslon Text"],
+                      "display-lg": ["Libre Caslon Text"],
+                      "label-md": ["Work Sans"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 bg-background dark:bg-on-background shadow-sm">
+<nav class="flex justify-between items-center max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-md">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim">Modern Bistro</div>
+<div class="hidden md:flex items-center gap-lg">
+<a class="font-body-lg text-body-lg text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors active:scale-95 transition-transform" href="main.html">Home</a>
+<a class="font-body-lg text-body-lg text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 active:scale-95 transition-transform" href="menu.html">Menu</a>
+<a class="font-body-lg text-body-lg text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors active:scale-95 transition-transform" href="about.html">About</a>
+<a class="font-body-lg text-body-lg text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors active:scale-95 transition-transform" href="contect.html">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-lg py-sm rounded-lg font-title-lg hover:bg-primary-container transition-all active:scale-95 shadow-sm">
+                Order Now
+            </button>
+</nav>
+</header>
+<main class="min-h-screen">
+<!-- Hero Section -->
+<section class="relative h-[409px] md:h-[512px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center brightness-75" data-alt="A professional food photography shot of a rustic bistro table setting. The scene features a variety of artisanal breads, fresh herbs, and soft morning sunlight streaming through a large window. The color palette is warm and inviting, dominated by earthy terracottas, forest greens, and soft cream tones, reflecting the Modern Bistro aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAqK0fBmsuZ2PP-VJNlx76EG3myMMIDjtEhDLsLxCviOHn4z1S2ytNHT3Rv06-C5O7g0vrluR_AHswyRkyQKm6WhlkG54CzFE6PetLku96AghAxRt0Wi1wLx30XVTi5_qYh6RjxnOgvKbO40H9LRe7RCP8Ho-L-4iPOILh4Po8Ayma58R4tyCrgG10HwfkrohdhveBBYTAaagLjbZPzNLZkWAOM7am4mC8_fkxl5ometm1nVhBsfcEr')"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile">
+<h1 class="font-display-lg text-display-lg md:text-display-lg text-on-primary mb-sm">Seasonal Selection</h1>
+<p class="font-body-lg text-body-lg text-on-primary max-w-2xl mx-auto">Heritage flavors crafted with contemporary precision. Our ingredients are sourced daily from local farmers and artisans.</p>
+</div>
+</section>
+<!-- Menu Categories Nav -->
+<div class="sticky top-[80px] z-40 bg-background/95 backdrop-blur-md py-md border-b border-outline-variant/30">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop flex justify-center gap-md">
+<a class="px-md py-xs rounded-full border border-secondary text-secondary font-label-md hover:bg-secondary hover:text-on-secondary transition-all" href="#starters">Starters</a>
+<a class="px-md py-xs rounded-full border border-secondary text-secondary font-label-md hover:bg-secondary hover:text-on-secondary transition-all" href="#mains">Mains</a>
+<a class="px-md py-xs rounded-full border border-secondary text-secondary font-label-md hover:bg-secondary hover:text-on-secondary transition-all" href="#desserts">Desserts</a>
+</div>
+</div>
+<!-- Specials Board -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop mt-xl">
+<div class="bg-secondary p-lg rounded-xl flex flex-col md:flex-row items-center gap-lg">
+<div class="w-full md:w-1/3">
+<img class="rounded-lg w-full aspect-square object-cover shadow-lg" data-alt="A high-contrast culinary close-up of a chef's special dish: Seared Scallops with a vibrant pea purée and edible flowers. The plate is a dark ceramic, making the bright greens and seared textures pop. The lighting is focused and dramatic, highlighting the tactile quality of the food in a sophisticated bistro style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtqlKc2l_wbxwM5zLeqJLVy9l64_ETgG59GDAJX7pdUdVoliG8D4yRf2pZgi1aJRp1IasgOKGu4pTYqnWM-4kHqA3Nem4fxxxNeKFFjo5RPI3Fx-AY1TtgUVlrTy6EdEla-XQsY5-2XiLXVWC0FXiggipgRm9usdsqUCLCYYiGoDaHfxIRL8S82zQCMt9RWugpirkflepdTnA3WT8N9tk_y7czAHPyJegHWzywV3mf0PnuHLXSHPPi"/>
+</div>
+<div class="w-full md:w-2/3 text-on-secondary">
+<span class="font-label-md bg-on-secondary/10 px-md py-xs rounded-full inline-block mb-sm">Chef's Recommendation</span>
+<h2 class="font-headline-md text-headline-md mb-sm">Pan-Seared Scallops &amp; Pea Emulsion</h2>
+<p class="font-body-lg text-body-lg mb-md opacity-90">Hand-dived scallops, minted pea purée, crispy pancetta, and lemon-infused oil. A refreshing start to your heritage dining journey.</p>
+<div class="flex items-center">
+<span class="font-headline-sm text-headline-sm">$24</span>
+<div class="ml-auto flex gap-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">set_meal</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Starters Section -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl" id="starters">
+<div class="flex items-center gap-md mb-lg">
+<h3 class="font-headline-md text-headline-md text-primary">The Beginning</h3>
+<div class="h-[1px] flex-grow bg-outline-variant"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-xl gap-y-lg">
+<!-- Item 1 -->
+<div class="flex flex-col gap-xs group">
+<div class="flex items-baseline justify-between">
+<h4 class="font-title-lg text-title-lg group-hover:text-primary transition-colors">Artisanal Sourdough</h4>
+<div class="dot-leader"></div>
+<span class="font-title-lg text-title-lg">$9</span>
+</div>
+<p class="font-body-md text-secondary max-w-[85%]">House-baked 48-hour sourdough served with cultured sea salt butter and balsamic reduction.</p>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col gap-xs group">
+<div class="flex items-baseline justify-between">
+<h4 class="font-title-lg text-title-lg group-hover:text-primary transition-colors">Forest Mushroom Soup</h4>
+<div class="dot-leader"></div>
+<span class="font-title-lg text-title-lg">$14</span>
+</div>
+<p class="font-body-md text-secondary max-w-[85%]">Creamy wild mushroom blend with truffle essence and a garnish of crispy sage.</p>
+</div>
+<!-- Item 3 -->
+<div class="flex flex-col gap-xs group">
+<div class="flex items-baseline justify-between">
+<h4 class="font-title-lg text-title-lg group-hover:text-primary transition-colors">Roasted Beetroot Salad</h4>
+<div class="dot-leader"></div>
+<span class="font-title-lg text-title-lg">$16</span>
+</div>
+<p class="font-body-md text-secondary max-w-[85%]">Heritage beets, whipped goat cheese, toasted hazelnuts, and a honey-thyme vinaigrette.</p>
+</div>
+<!-- Item 4 -->
+<div class="flex flex-col gap-xs group">
+<div class="flex items-baseline justify-between">
+<h4 class="font-title-lg text-title-lg group-hover:text-primary transition-colors">Beef Carpaccio</h4>
+<div class="dot-leader"></div>
+<span class="font-title-lg text-title-lg">$18</span>
+</div>
+<p class="font-body-md text-secondary max-w-[85%]">Thinly sliced grass-fed beef, capers, parmesan shavings, and wild arugula with lemon oil.</p>
+</div>
+</div>
+</section>
+<!-- Mains Section (Bento Grid Style) -->
+<section class="bg-surface-container-low py-xl" id="mains">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex items-center gap-md mb-lg">
+<h3 class="font-headline-md text-headline-md text-primary">The Main Event</h3>
+<div class="h-[1px] flex-grow bg-outline-variant"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md h-auto md:h-[800px]">
+<!-- Large Feature Main -->
+<div class="md:col-span-8 md:row-span-2 bistro-card-hover rounded-xl overflow-hidden bg-background shadow-sm border border-outline-variant/10">
+<div class="h-1/2 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A gourmet presentation of a slow-cooked beef short rib on a bed of creamy polenta. The dish is garnished with micro-greens and a rich red wine reduction. The photograph uses a shallow depth of field, highlighting the tender texture of the meat and the warm, creamy tones of the polenta. The setting is an elegant, minimalist bistro environment with soft ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv7NRAyDqkNmThQ0NpsVnqx9wPhIh5XW6YM4DBN6l3SpVaW1QKoBTjrOe7lTOFtsM8qFJAB5qh60UQaPxwy3dytmGVxMFTyUt0KEnB4ccVCdjfHpq4c04uCfk9lrHUJhTwakJmdq4jTPMW2X8Wyf1ffyZ_GvJ4DcELalsUN7bG_IJ-gA1y7GsR63UKfW3cY78tFOLj2BAoSWg0G0mT3moMqFT3-AXMIfLRFZnrobo8m_BJu2XPLbdf"/>
+</div>
+<div class="p-lg">
+<div class="flex justify-between items-start mb-sm">
+<h4 class="font-headline-sm text-headline-sm">Slow-Braised Short Rib</h4>
+<span class="font-headline-sm text-primary">$38</span>
+</div>
+<p class="font-body-lg text-body-lg text-secondary mb-md">Cooked for 12 hours in a rich Cabernet reduction, served over creamy heritage corn polenta and seasonal charred root vegetables.</p>
+<div class="flex gap-sm">
+<span class="bg-secondary-container text-on-secondary-container px-md py-xs rounded-full font-label-md">Signature</span>
+<span class="bg-surface-variant text-on-surface-variant px-md py-xs rounded-full font-label-md">Gluten Free</span>
+</div>
+</div>
+</div>
+<!-- Side Main 1 -->
+<div class="md:col-span-4 bistro-card-hover rounded-xl overflow-hidden bg-background shadow-sm border border-outline-variant/10 flex flex-col">
+<div class="h-40">
+<img class="w-full h-full object-cover" data-alt="A beautiful plate of Wild Mushroom Risotto, finished with a generous shaving of fresh black truffles and a sprinkle of chives. The lighting is warm and golden, emphasizing the creamy texture of the arborio rice and the earthy browns of the mushrooms. The overall aesthetic is rustic yet refined, fitting the Modern Bistro style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9imzl_WDqLWYO2ptW6gwISicY81NkqXsUDev_BoZpdCzUnm5qLUbgb-ZxUitR2U0TY7So3sM4qweyRxLRziyNRhMldRkfqcVMFmrg2VBhjVs6yS77YZ3QUliB95a-ulbwWZWVWCv9lYdcMpXsN1L_lnxdRcV-SYuaAZAUvnR9aJY3T_aH3QP7Kj1ca846vmGFu_82xxwgQFm__UgVAdDi6im_NK0ZoUeCNw7m7X3swqGK_A52R9pe"/>
+</div>
+<div class="p-md flex-grow">
+<h4 class="font-title-lg text-title-lg mb-xs">Wild Mushroom Risotto</h4>
+<p class="font-body-md text-secondary mb-md">Arborio rice, seasonal mushrooms, aged parmesan, and a hint of white truffle oil.</p>
+<span class="font-title-lg text-primary">$28</span>
+</div>
+</div>
+<!-- Side Main 2 -->
+<div class="md:col-span-4 bistro-card-hover rounded-xl overflow-hidden bg-background shadow-sm border border-outline-variant/10 flex flex-col">
+<div class="h-40">
+<img class="w-full h-full object-cover" data-alt="A perfectly roasted duck breast, sliced and served with a vibrant cherry gastrique and parsnip purée. The skin is crispy and golden, while the meat is a tender pink. The dish is styled with minimalist elegance on a white ceramic plate, captured in bright, natural light that showcases the rich colors and textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH0TtBv7E5OPM0h5oPg7YGnOsdvXHBRUtGk-lc4ieWOX1zMbXBp4UaPdKrSOsOGkT78wVs1becxjyOZqGCthEl8idQ9_1y_K_5BFr0WlmNha3pdyGBLoaZv9YO3KqVgdWUiM0TbpwFmpecOcaS0voIo_2HLTj4TxJSRPp8XOE3ABKp8TOU7HG-mdRehcJ3lIT0_aAybVdnBmSG0swdyvl47msrrSi1uyih5P5T--qMHaSOPFob8bPV"/>
+</div>
+<div class="p-md flex-grow">
+<h4 class="font-title-lg text-title-lg mb-xs">Roasted Duck Breast</h4>
+<p class="font-body-md text-secondary mb-md">Crispy skin duck, cherry gastrique, parsnip purée, and wilted rainbow chard.</p>
+<span class="font-title-lg text-primary">$34</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Desserts Section -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl" id="desserts">
+<div class="flex items-center gap-md mb-lg">
+<h3 class="font-headline-md text-headline-md text-primary">Sweet Finale</h3>
+<div class="h-[1px] flex-grow bg-outline-variant"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Dessert 1 -->
+<div class="text-center">
+<div class="w-40 h-40 mx-auto rounded-full overflow-hidden mb-md shadow-md border-4 border-background">
+<img class="w-full h-full object-cover" data-alt="A classic Vanilla Bean Crème Brûlée with a perfectly caramelized sugar crust, topped with fresh raspberries and a sprig of mint. The photograph is a close-up that captures the crackled texture of the sugar and the creamy interior. The lighting is soft and flattering, creating a luxurious and tempting dessert image." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrODir0ppdeMJKe7HJ18ZpzAYznlBfiZoqHGFnPGoIbqxcRxlvJ5kByf5dKbOYmiUQm-lThyArLC9CCMJUDTFgqM1YD7HLhBBsf9yKBZXu2hBz02JuKh1mA5_-h1zstat7yY1czJELlY1NwjViIOLiNVXDbke9ewFcEOPBLQvePOplFPufuG_8dR6-VFKJ3QObvQBiAo0qArLrjtneO6PDk4GBXeqW8HLXU-3DuXjvl02PEP7QPl6t"/>
+</div>
+<h4 class="font-title-lg text-title-lg mb-xs">Crème Brûlée</h4>
+<p class="font-body-md text-secondary mb-sm px-md">Tahitian vanilla bean custard with a crisp caramelized lid and seasonal berries.</p>
+<span class="font-title-lg text-primary">$12</span>
+</div>
+<!-- Dessert 2 -->
+<div class="text-center">
+<div class="w-40 h-40 mx-auto rounded-full overflow-hidden mb-md shadow-md border-4 border-background">
+<img class="w-full h-full object-cover" data-alt="A decadent dark chocolate lava cake, freshly baked with a molten center beginning to ooze out. It is served with a scoop of pistachio gelato on the side. The image is rich and indulgent, using deep chocolate tones and vibrant greens, presented in a modern, moody bistro setting with warm spot-lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWhVj06Odax0e-p2oQ1PRsp4qF5E8jLmQe16LHmkz55SqLMZIN4jnx3iVCfJOUppX8jzcQ1jntTXfKB0sRrCsJbBnJKTs7OVfRnyX0qYfG-DnActXVKRiLM0XzyQ_frqATlmYpwE32uXg_h45BB_cl8LmFUaNJdHTxexYpQ9yRaKgSGqcYqH4gWwq3s0s4mYNtJFKqP6uzzDcJxkCpW4oVkTNvKiEGFzpb3YYMwcaREK77L-YpvWCm"/>
+</div>
+<h4 class="font-title-lg text-title-lg mb-xs">Molten Chocolate Cake</h4>
+<p class="font-body-md text-secondary mb-sm px-md">70% dark cocoa lava cake served with handcrafted pistachio gelato.</p>
+<span class="font-title-lg text-primary">$14</span>
+</div>
+<!-- Dessert 3 -->
+<div class="text-center">
+<div class="w-40 h-40 mx-auto rounded-full overflow-hidden mb-md shadow-md border-4 border-background">
+<img class="w-full h-full object-cover" data-alt="A deconstructed lemon tart featuring zesty lemon curd, buttery shortbread crumbs, and toasted meringue peaks. The arrangement is artistic and contemporary, with splashes of yellow and white on a slate-colored plate. The photography style is clean and high-key, emphasizing freshness and culinary craft." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjrkLouDP1D3-jf0eGJ9tnrkMDdYXKdbRdledlOrCHzMxO6I5xKvl37YGrxld4T8ilW3puuBpTahi-n7oeXW6bnxQbsg3_05yrXui0HAG9pjzPoZjfSeogKZyT27WxqwwJe27zuuq6DP1Y8mOA4vbWmwvQgwmVpM_XmkEhT3LDI8vwC9jnUnCGIAvnaLh_YYpAH-NQvlPNfdgH09dYvRyhFbjJjETcr9UhQQuT6tVqz4q5Nv_DFxl5"/>
+</div>
+<h4 class="font-title-lg text-title-lg mb-xs">Lemon Tart Deconstructed</h4>
+<p class="font-body-md text-secondary mb-sm px-md">Zesty lemon curd, buttery shortbread soil, and toasted Italian meringue.</p>
+<span class="font-title-lg text-primary">$11</span>
+</div>
+</div>
+</section>
+<!-- Newsletter CTA -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop mb-xl">
+<div class="bg-surface-container-highest p-xl rounded-xl text-center">
+<h3 class="font-headline-md text-headline-md mb-sm">Join the Table</h3>
+<p class="font-body-lg text-body-lg text-secondary mb-lg max-w-xl mx-auto">Subscribe for exclusive seasonal updates, chef's table invites, and private events.</p>
+<form class="flex flex-col md:flex-row gap-sm max-w-md mx-auto">
+<input class="flex-grow bg-background border-none border-b-2 border-secondary focus:ring-0 rounded-none font-body-md" placeholder="Your email address" type="email"/>
+<button class="bg-primary text-on-primary px-lg py-sm rounded-lg font-title-lg hover:bg-primary-container transition-all active:scale-95" type="submit">Join</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-secondary dark:bg-on-secondary-fixed">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-xl">
+<div class="flex flex-col gap-md">
+<div class="font-headline-sm text-headline-sm text-on-secondary">Modern Bistro</div>
+<p class="font-label-md text-label-md text-on-secondary opacity-80">© 2024 Modern Bistro. Crafting heritage flavors.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-label-md text-on-secondary font-bold uppercase tracking-widest">Visit Us</span>
+<p class="font-label-md text-label-md text-secondary-fixed-dim">Hours: Mon-Sun 8am-10pm</p>
+<p class="font-label-md text-label-md text-secondary-fixed-dim">123 Gourmet Ave, Foodie City</p>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-label-md text-on-secondary font-bold uppercase tracking-widest">Connect</span>
+<a class="font-label-md text-label-md text-secondary-fixed-dim hover:text-on-primary-container transition-colors cursor-pointer" href="#">Instagram</a>
+<a class="font-label-md text-label-md text-secondary-fixed-dim hover:text-on-primary-container transition-colors cursor-pointer" href="#">Facebook</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple active scroll highlighting for category nav
+        window.addEventListener('scroll', () => {
+            const sections = ['starters', 'mains', 'desserts'];
+            let current = '';
+
+            sections.forEach(section => {
+                const element = document.getElementById(section);
+                const rect = element.getBoundingClientRect();
+                if (rect.top <= 150) {
+                    current = section;
+                }
+            });
+
+            const navLinks = document.querySelectorAll('nav a, div.sticky a');
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('bg-secondary', 'text-on-secondary');
+                    link.classList.remove('text-secondary');
+                } else if (link.getAttribute('href')?.startsWith('#')) {
+                    link.classList.remove('bg-secondary', 'text-on-secondary');
+                    link.classList.add('text-secondary');
+                }
+            });
+        });
+    </script>
+</body></html>

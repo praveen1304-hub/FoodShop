@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Story | Modern Bistro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "primary-container": "#a0522d",
+                    "on-secondary-fixed-variant": "#364c3c",
+                    "surface-variant": "#ebe1da",
+                    "on-tertiary-container": "#e9e8e4",
+                    "primary-fixed-dim": "#ffb596",
+                    "tertiary": "#50504d",
+                    "inverse-primary": "#ffb596",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#1b1c1a",
+                    "inverse-on-surface": "#f9efe8",
+                    "secondary-fixed": "#d0e9d4",
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#f1e6df",
+                    "background": "#fff8f4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#360f00",
+                    "secondary": "#4d6453",
+                    "surface-container-highest": "#ebe1da",
+                    "on-background": "#1f1b17",
+                    "secondary-fixed-dim": "#b4cdb8",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#fcf2ea",
+                    "surface-container": "#f6ece5",
+                    "surface-tint": "#944925",
+                    "outline": "#87736b",
+                    "secondary-container": "#cde6d1",
+                    "on-primary-container": "#ffe1d6",
+                    "tertiary-container": "#686865",
+                    "primary-fixed": "#ffdbcd",
+                    "surface": "#fff8f4",
+                    "on-secondary-container": "#516857",
+                    "on-surface-variant": "#54433c",
+                    "on-primary-fixed-variant": "#76320f",
+                    "tertiary-fixed": "#e4e2de",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#352f2b",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#e2d8d1",
+                    "on-tertiary-fixed-variant": "#474744",
+                    "primary": "#823b18",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#fff8f4",
+                    "tertiary-fixed-dim": "#c8c6c3",
+                    "outline-variant": "#dac1b8",
+                    "on-secondary-fixed": "#0b2013",
+                    "on-surface": "#1f1b17"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "12px",
+                    "margin-desktop": "64px",
+                    "xl": "80px",
+                    "gutter": "20px",
+                    "base": "8px",
+                    "margin-mobile": "16px",
+                    "md": "24px",
+                    "xs": "4px",
+                    "lg": "48px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Work Sans"],
+                    "title-lg": ["Work Sans"],
+                    "body-md": ["Work Sans"],
+                    "display-lg-mobile": ["Libre Caslon Text"],
+                    "headline-sm": ["Libre Caslon Text"],
+                    "headline-md": ["Libre Caslon Text"],
+                    "display-lg": ["Libre Caslon Text"],
+                    "label-md": ["Work Sans"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .dot-leader {
+            display: flex;
+            align-items: baseline;
+        }
+        .dot-leader::after {
+            content: "";
+            flex: 1;
+            border-bottom: 1px dotted #87736b;
+            margin: 0 8px;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 bg-background dark:bg-on-background shadow-sm">
+<nav class="flex justify-between items-center max-w-7xl mx-auto px-margin-desktop py-md">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim">Modern Bistro</div>
+<div class="hidden md:flex items-center gap-lg">
+<a class="font-body-lg text-body-lg text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors active:scale-95 transition-transform" href="main.html">Home</a>
+<a class="font-body-lg text-body-lg text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors active:scale-95 transition-transform" href="menu.html">Menu</a>
+<a class="font-body-lg text-body-lg text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="about.html">About</a>
+<a class="font-body-lg text-body-lg text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors active:scale-95 transition-transform" href="contect.html">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-md py-xs rounded-lg font-label-md text-label-md hover:bg-primary-container transition-all active:scale-95">
+                Order Now
+            </button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[716px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-[0.85]" data-alt="A warm and inviting wide shot of a modern bistro interior during golden hour. Soft sunbeams filter through large windows, illuminating rustic wooden tables, emerald green velvet chairs, and hanging copper pendant lights. The atmosphere is sophisticated yet cozy, with a palette of terracotta, forest green, and creamy whites. Deep shadows and bright highlights create a cinematic, high-end culinary setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9istnKmFOx_v4m7Sqafjt1e_nH4KgnvsYQ9FvX3NnEHyHalQt0CSHIBMuUQ113ckUeGHHQtvjUz9iC38gJfKH2HMJbjdXcvH0zDl5whkq3CBLUCazdycg94Lnapg9kNq7PVa8XnfUwZDBtklY5HeADOAs6JxFBN5k5PzlDNg9IFoVZMlDSu_BXptq5hyjlKF6pa5-CCqpe9e9eGJM4-1ABotDplccf4TqdfNSjOC9Uig7ZcJPb0qt"/>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-margin-desktop w-full">
+<div class="max-w-2xl bg-background/90 backdrop-blur-sm p-lg rounded-xl shadow-xl">
+<h1 class="font-display-lg text-display-lg text-primary mb-md">Crafting Heritage Flavors</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Established with a passion for provenance and the timeless art of hospitality, Modern Bistro is where tradition meets contemporary culinary innovation.</p>
+</div>
+</div>
+</section>
+<!-- Our Story: Bento Layout -->
+<section class="py-xl max-w-7xl mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-7 flex flex-col justify-center reveal">
+<h2 class="font-headline-md text-headline-md text-primary mb-md">Our Humble Origins</h2>
+<p class="font-body-lg text-body-lg text-on-surface mb-md">It started in 1994, in a small corner of the historic market district. Our founder, Elena Rossi, envisioned a place where the simple integrity of farm-to-table ingredients could be celebrated in a setting that felt like a home away from home.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Every wooden beam in our dining room and every recipe in our kitchen carries the weight of that history. We believe that great food is about more than just taste—it's about the stories told across the table and the connections forged over a shared meal.</p>
+</div>
+<div class="md:col-span-5 reveal">
+<div class="rounded-xl overflow-hidden aspect-[4/5] shadow-lg">
+<img class="w-full h-full object-cover" data-alt="A vintage-style close-up photograph of a pair of hands dusting flour over a rustic wooden table. Around the hands are fresh sprigs of rosemary, a ceramic bowl of olive oil, and roughly cut sourdough bread. The lighting is moody and directional, highlighting the tactile textures of the grain and the flour. The color scheme features warm browns and muted greens in a bistro-inspired aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1cNjfSD0Oyu6rnnWdzAWCy0NxumMrzDLGdNSQXAoR2WH0V4YTOenjiYqyTRBkXYjhWkZs1sgOodhEkhcD_gOsAq81FGiCpF7ykfBC8PtVzFU55FQZydyjTgtawWb38VQWZkW_kjuiP4pPjp8mhhrCZJlRTHCAr9AvzrEk5yM0tyHq_XvvVJPZawLcQua7Rc7e3yVEmfmphL4LcK6SP7bYIzLV5pip1pMADRTlqKH2TeGERqqcL0_i"/>
+</div>
+</div>
+<div class="md:col-span-4 reveal">
+<div class="bg-secondary text-on-secondary p-lg rounded-xl h-full flex flex-col justify-center">
+<span class="material-symbols-outlined text-4xl mb-md">eco</span>
+<h3 class="font-headline-sm text-headline-sm mb-sm">Sustainably Sourced</h3>
+<p class="font-body-md text-body-md opacity-90">We partner with local farmers and artisans who share our commitment to regenerative practices and absolute quality.</p>
+</div>
+</div>
+<div class="md:col-span-8 reveal">
+<div class="rounded-xl overflow-hidden h-full min-h-[300px]">
+<img class="w-full h-full object-cover" data-alt="A vibrant, sun-drenched outdoor shot of a local organic farm. Long rows of lush green vegetables lead the eye toward a distant farmhouse. The sky is a clear, pale blue, and the lighting is bright and airy. The image conveys freshness, provenance, and a deep connection to the land, maintaining the premium 'Modern Bistro' visual language of natural beauty." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq6aP6NeO_M2rKuHNXZcVR0Y3Yu4pA0hVODRrAQxmcbgNeObw2_8Hmi15SphT228yh1U9MaDlLFN_UufLOFPr-cqfsD8DJ-bKvBcFP5P9EyL0mtNhoArvoFJMOqU7NjsfwSWmXNOzm9gb_XrOJMs680edFll4Za0KcoeuM8645s41Ca__2Eag3kDxztp8Em31V9s2jfjsQzVdxxDfd7cezRtZ2oPVq8RvjNi-ZO8xIfMCThf3fke_d"/>
+</div>
+</div>
+</div>
+</section>
+<!-- The Team Section -->
+<section class="py-xl bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-margin-desktop text-center mb-lg">
+<h2 class="font-display-lg text-display-lg text-primary mb-sm">The Hands Behind the Craft</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Meet the passionate individuals who bring our vision to life every single day.</p>
+</div>
+<div class="max-w-7xl mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Team Member 1 -->
+<div class="group reveal">
+<div class="relative overflow-hidden rounded-xl mb-md aspect-square shadow-sm group-hover:shadow-xl transition-all duration-300">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A professional portrait of a head chef in a clean white tunic, standing in a brightly lit professional kitchen. He has a warm, confident expression. The background is slightly blurred, showing stainless steel surfaces and copper pans. The lighting is soft and flattering, emphasizing a mood of expertise and approachability within a modern bistro setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL6lxVOJQ8iwNlKVIxBKEuAyT22P3LFZhk-KnOUCjx4RHS9WT_nImtERtdSXZbGhxPKmr4kS7Mw6F0qOTRMdojnoQvTVpiaEqhQtYSSJrFpbjuXQTWd5m8MdRX5rEe_0BXVO4s6fc6g4nAgmCFF1N3TWkC2UBXSgRRLbrQQ0UAPLjWrSNYQ-lh6Y1wXJVbmwFkOERk5vdShApX9A7PQNxC3H3aCgRhFs8npBLAheym8gWZzl9WN9uA"/>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary">Chef Julian Vane</h4>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest">Executive Chef</p>
+</div>
+<!-- Team Member 2 -->
+<div class="group reveal">
+<div class="relative overflow-hidden rounded-xl mb-md aspect-square shadow-sm group-hover:shadow-xl transition-all duration-300">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A portrait of a smiling female sommelier holding a glass of red wine in a sophisticated cellar environment. She is wearing a dark forest green blazer. The background features floor-to-ceiling wooden wine racks filled with bottles. Warm, ambient lighting creates a rich, tactile feel. The aesthetic is elegant and knowledgeable, consistent with high-end bistro branding." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5ZqZ9PIJ7rWIB2bOKX_QEdXPqPGfFuHN86CycM9Ml8oKoZwtAvwoSjJxo0F9vgKqXFW5An3S6KeJYN68nAprvMG1QxuYcHRjNez2vPFUaGw0ph2LBGNgrGgs7VgVOjqHrXhDOx0Z4IU_WacnSoJ5k5CEantPxQikmUdJRP-4KeIWWON4Pnl8Ytx6TdUek_80K5VJuj1TUatSfnZm94Qdzj7fzPlix936mQuoFDFobn5vzSPMiaKX4"/>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary">Maria Sorvino</h4>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest">Sommelier</p>
+</div>
+<!-- Team Member 3 -->
+<div class="group reveal">
+<div class="relative overflow-hidden rounded-xl mb-md aspect-square shadow-sm group-hover:shadow-xl transition-all duration-300">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A portrait of a male pastry chef delicately placing a garnish on a minimalist dessert. He is wearing a grey apron. The background is a clean, bright pastry studio with warm lighting. Focus is sharp on the chef's hands and the intricate dessert. The mood is precise, artisanal, and artistic, fitting the Modern Bistro's focus on craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxxoxFrvyVGT82O32UlGUrXeF3DDVhcLYvhRU62WPe2cmPZpzMddVJNTyhxfPawHmNXDOd3GIzAqcyibj-THDfVHNRb0ozR449xnHS66rfxR-tYX4VZ1dUDDGFVKIGrs0zEfw5tcF-J3bHLVTcB8jfHVI1xoKrjksKQ_QGYrVFojOB35eXkW_CJXgnJMj3WgcXdcRTlp-YU16jca9CiG-ZGGV6aav5IBL93e7XvSbNa2sKe_vheHul"/>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary">Marcus Thorne</h4>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest">Pastry Lead</p>
+</div>
+</div>
+</section>
+<!-- Quality Philosophy (The Specials Board Style) -->
+<section class="py-xl">
+<div class="max-w-5xl mx-auto px-margin-desktop">
+<div class="bg-secondary dark:bg-on-secondary-container p-xl rounded-xl text-on-secondary relative overflow-hidden">
+<!-- Subtle background decoration -->
+<div class="absolute top-[-50px] right-[-50px] opacity-10">
+<span class="material-symbols-outlined text-[300px]">restaurant</span>
+</div>
+<div class="relative z-10 text-center">
+<h2 class="font-display-lg text-display-lg mb-lg">The Bistro Manifesto</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl text-left">
+<div>
+<h3 class="font-headline-sm text-headline-sm mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined">local_dining</span>
+                                    Honest Ingredients
+                                </h3>
+<p class="font-body-md text-body-md opacity-80">We never compromise. If the produce isn't at its peak, it doesn't make it to the plate. We celebrate seasonality as a strict rule, not a suggestion.</p>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined">favorite</span>
+                                    Intentional Service
+                                </h3>
+<p class="font-body-md text-body-md opacity-80">Hospitality is an art of noticing. We strive to anticipate your needs before you even realize them, creating a seamless flow from arrival to departure.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-xl text-center reveal">
+<div class="max-w-3xl mx-auto px-margin-desktop">
+<h2 class="font-headline-md text-headline-md text-primary mb-md">Experience the Modern Bistro</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg">Join us for an evening of exceptional flavors and warm hospitality. We look forward to serving you.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-md">
+<button class="bg-primary text-on-primary px-lg py-md rounded-lg font-title-lg text-title-lg hover:shadow-lg hover:-translate-y-1 transition-all active:translate-y-0">
+                        Book a Table
+                    </button>
+<button class="border-2 border-secondary text-secondary px-lg py-md rounded-lg font-title-lg text-title-lg hover:bg-secondary hover:text-on-secondary transition-all active:scale-95">
+                        View our Menu
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-secondary dark:bg-on-secondary-fixed text-on-secondary dark:text-secondary-fixed mt-xl">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg max-w-7xl mx-auto px-margin-desktop py-xl">
+<div class="flex flex-col gap-md">
+<div class="font-headline-sm text-headline-sm text-on-secondary">Modern Bistro</div>
+<p class="font-label-md text-label-md opacity-80 max-w-xs">Crafting heritage flavors and modern experiences in the heart of the city.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-label-md text-on-secondary font-bold mb-xs">Contact &amp; Hours</span>
+<div class="font-label-md text-label-md text-secondary-fixed-dim">Hours: Mon-Sun 8am-10pm</div>
+<div class="font-label-md text-label-md text-secondary-fixed-dim">123 Gourmet Ave, Foodie City</div>
+<div class="font-label-md text-label-md text-secondary-fixed-dim hover:text-on-primary-container transition-colors cursor-pointer">hello@modernbistro.com</div>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-label-md text-on-secondary font-bold mb-xs">Socials</span>
+<div class="flex flex-col gap-sm">
+<a class="font-label-md text-label-md text-secondary-fixed-dim hover:text-on-primary-container transition-colors cursor-pointer" href="#">Instagram</a>
+<a class="font-label-md text-label-md text-secondary-fixed-dim hover:text-on-primary-container transition-colors cursor-pointer" href="#">Facebook</a>
+<a class="font-label-md text-label-md text-secondary-fixed-dim hover:text-on-primary-container transition-colors cursor-pointer" href="#">Twitter</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-margin-desktop py-md border-t border-on-secondary/10 text-center">
+<p class="font-label-md text-label-md opacity-60">© 2024 Modern Bistro. Crafting heritage flavors.</p>
+</div>
+</footer>
+<script>
+        // Simple Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Subtle parallax or interactions can be added here
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroImage = document.querySelector('section img');
+            if(heroImage) {
+                heroImage.style.transform = `translateY(${scrolled * 0.1}px)`;
+            }
+        });
+    </script>
+</body></html>
